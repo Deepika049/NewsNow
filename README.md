@@ -1,69 +1,70 @@
-# CodeIgniter 4 Application Starter
+# NewsNow – Final Project (CodeIgniter)
 
-## What is CodeIgniter?
+## Student Details
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+- **Name:** Deepika M
+- **Registration Number:** 24UG00504
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+## Project Description
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+NewsNow is a web-based news application developed using the CodeIgniter 4 framework, PHP and MySQL.
 
-## Installation & updates
+The application allows users to browse news articles, explore different categories, search for articles and access user accounts. It also provides an admin section for managing news articles.
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+## Technologies Used
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+- PHP
+- CodeIgniter 4.7.6
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- XAMPP
+- Composer
 
-## Setup
+## Features
 
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
+1. Home page displaying news articles.
+2. User registration.
+3. User login and logout.
+4. Category-based news browsing.
+5. Search functionality.
+6. Individual article viewing.
+7. Admin dashboard.
+8. Add and edit news articles.
+9. Database connectivity using MySQL.
+10. MVC architecture using CodeIgniter.
 
-## Important Change with index.php
+## Project Structure
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+The project follows the MVC (Model-View-Controller) architecture.
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+- **Models:** Handle database operations.
+- **Views:** Display the application's pages.
+- **Controllers:** Handle user requests and application logic.
 
-**Please** read the user guide for a better explanation of how CI4 works!
+## Database
 
-## Repository Management
+Database name: `NewsNow`
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+The application uses MySQL to store user details, news articles and categories.
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+## How to Run the Project
 
-## Server Requirements
+1. Install XAMPP and Composer.
+2. Start Apache and MySQL.
+3. Open the project folder in the terminal.
+4. Configure the database settings in the `.env` file.
+5. Make sure the MySQL database `NewsNow` exists and contains the required tables.
+6. Run the following command:
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+   `php spark serve`
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+7. Open the application in your browser:
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
+   `http://localhost:8080`
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+## Project Purpose
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+The purpose of this project is to understand PHP web application development using CodeIgniter, MVC architecture, database integration, authentication and CRUD operations.
